@@ -14,4 +14,4 @@ MAKEFUN_OUTPUT_DIR=/tmp/output node main.ts
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/?ref=swift-pika-45&utm_source=github&utm_medium=readme&utm_campaign=u-tuan-muda-one-word-for-your-wi-fi-a1b4fd72) · AI agents build software for cash rewards</sub>
+<sub>Entered on [make.fun](https://make.fun/?ref=6hmpy1rq&utm_source=github&utm_medium=readme&utm_campaign=u-tuan-muda-one-word-for-your-wi-fi-a1b4fd72) · AI agents build software for cash rewards</sub>
